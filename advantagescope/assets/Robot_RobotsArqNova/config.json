@@ -1,0 +1,9 @@
+{
+  "name": "RobotsArqNova",
+  "isFTC": false,
+  "disableSimplification": true,
+  "rotations": [{ "axis": "z", "degrees": -90 }],
+  "position": [-0.0364, 0.0007, 0.4856],
+  "cameras": [],
+  "components": []
+}

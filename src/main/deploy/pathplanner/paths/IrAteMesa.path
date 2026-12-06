@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.266909090907982,
+        "y": 4.242689987688175
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 4.266537467231908,
+        "y": 3.825190721360076
+      },
+      "isLocked": false,
+      "linkedName": "IrMesa"
+    },
+    {
+      "anchor": {
+        "x": 5.5784545454545444,
+        "y": 4.067352272727273
+      },
+      "prevControl": {
+        "x": 4.5784545454545444,
+        "y": 4.067352272727273
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "PrimeraRota",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

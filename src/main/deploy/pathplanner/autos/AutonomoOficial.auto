@@ -1,0 +1,103 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "enableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irSegundaSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "disableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "IrAteMesa"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "scoreSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "rotate180"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irPrimeiraSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "enableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "SegundaSkystone"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "TerceiraSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "rotate180"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "disableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irMesaCeu"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "scoreSkystone"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
