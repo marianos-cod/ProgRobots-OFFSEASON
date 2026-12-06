@@ -1,1 +1,0 @@
-V8 em Java/WPILib com arquitetura IO, PathPlanner, odometria com Pigeon 2 e logs AdvantageKit/AdvantageScope. Saída do autônomo limitada a 40% por segurança nos testes sem bumper. Pendências: calibrar encoders e gyro, validar sinais/seguimento e ampliar a telemetria antes do uso físico.
