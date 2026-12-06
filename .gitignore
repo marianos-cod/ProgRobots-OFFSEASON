@@ -1,8 +1,0 @@
-.gradle/
-build/
-bin/
-*.log
-logs/
-logs-roboRIO/
-*.wpilog
-*.revlog
