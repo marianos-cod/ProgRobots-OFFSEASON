@@ -1,9 +1,0 @@
-V8 COM PIGEON NA ODOMETRIA
-
-O ZIP original permanece preservado. Alteração isolada em DriveIOSparkMax.java e Drive.java: heading real pelo Pigeon CAN 22; odometria/prontidão exigem gyro válido e finito; sem fallback automático para rodas. Perda do sinal congela a pose e cancela o auto por sua checagem de prontidão. Teleop mantém a política anterior.
-
-O limiar de latência original de 0,25 s foi mantido. Montagem e ID precisam de validação física. Girar à esquerda deve aumentar yaw. Reset de pose usa o offset da odometria, sem zerar o Pigeon. Após perda de sensor, revalidar a pose antes de reiniciar.
-
-Compilação aprovada e 9 testes com SensorIO aprovados; Autonomo2 SIM mantém os números da versão original. Nenhum teste CAN físico ou deploy foi feito. Os 14 .path e 2 .auto estão byte a byte iguais aos originais. Nenhuma outra correção funcional foi aplicada: intake continua ausente, elevador real não implementado, sinais e limites de tensão requerem validação.
-
-Projeto fonte: não inclui caches build/.gradle/bin nem logs históricos. Dependências são as mesmas do original e são obtidas pelo Gradle. README histórico tem outras divergências documentadas no relatório e não substitui conferência no fonte.
