@@ -3,24 +3,24 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 4.266909090907982,
-        "y": 4.957329545453888
+        "x": 2.643090909090909,
+        "y": 5.0900454545454545
       },
       "prevControl": null,
       "nextControl": {
-        "x": 4.2668831465926,
-        "y": 4.6240334474513345
+        "x": 2.6430649647755278,
+        "y": 4.756749356542901
       },
       "isLocked": false,
       "linkedName": "PontoFinal"
     },
     {
       "anchor": {
-        "x": 4.266909090907982,
+        "x": 2.7331,
         "y": 4.242689987688175
       },
       "prevControl": {
-        "x": 4.267197084064774,
+        "x": 2.7333879931567924,
         "y": 4.566234851510998
       },
       "nextControl": null,
@@ -42,13 +42,13 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": 180.0
   },
   "reversed": false,
   "folder": "PrimeraRota",
   "idealStartingState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": 180.0
   },
   "useDefaultConstraints": true
 }

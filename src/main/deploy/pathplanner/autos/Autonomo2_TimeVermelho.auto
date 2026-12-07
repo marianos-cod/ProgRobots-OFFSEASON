@@ -1,0 +1,97 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Peca1_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "enableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Peca2_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "disableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "IrMesa2_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "scoreSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "rotate180"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "enableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "PrimeiraPeca_TimeVermelho"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "SegundaPeca_TimeVermelho"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "TerceiraPeca_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "disableIntake"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "rotate180"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irMesa_TimeVermelho"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

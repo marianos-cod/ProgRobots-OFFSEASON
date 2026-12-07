@@ -1,0 +1,103 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irSkystone_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "enableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irSegundaSkystone_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "disableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "IrAteMesa_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "scoreSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "rotate180"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irPrimeiraSkystone_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "enableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "SegundaSkystone_TimeVermelho"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "TerceiraSkystone_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "rotate180"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "disableIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irMesaCeu_TimeVermelho"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "scoreSkystone"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

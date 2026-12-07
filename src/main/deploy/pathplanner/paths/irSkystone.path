@@ -64,12 +64,12 @@
     },
     {
       "anchor": {
-        "x": 4.266909090907982,
-        "y": 4.957329545453888
+        "x": 2.643090909090909,
+        "y": 5.0900454545454545
       },
       "prevControl": {
-        "x": 4.287680263474088,
-        "y": 5.208645202432187
+        "x": 2.6638620816570153,
+        "y": 5.341361111523754
       },
       "nextControl": null,
       "isLocked": false,
@@ -90,7 +90,7 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": 180.0
   },
   "reversed": false,
   "folder": "PrimeraRota",
